@@ -26,8 +26,10 @@ frontend/.env
 # Node / Frontend
 frontend/node_modules/
 frontend/dist/
+frontend/build/
 node_modules/
 dist/
+build/
 npm-debug.log*
 yarn-error.log*
 pnpm-debug.log*
@@ -35,5 +37,8 @@ pnpm-debug.log*
 # IDEs & OS
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 .DS_Store
 Thumbs.db
